@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/HelenRaven/TestGuru/Lesson3/Entity%20Diagram.png)
